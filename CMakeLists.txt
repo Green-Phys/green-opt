@@ -24,7 +24,7 @@ else ()
     set(GIT_HASH "${GIT_HASH}**${PROJECT_NAME}:${TMP_HASH}" CACHE INTERNAL "")
 endif ()
 
-list(APPEND CMAKE_MODULE_PATH ${CMAKE_SOURCE_DIR}/cmake)
+list(APPEND CMAKE_MODULE_PATH ${CMAKE_CURRENT_SOURCE_DIR}/cmake)
 
 # CMP0144 (CMake >= 3.27): let find_package also honour upper-case <PACKAGENAME>_ROOT,
 # e.g. EIGEN3_ROOT as exported by many HPC environment modules.
